@@ -1,4 +1,3 @@
-//git test
 let flags = {}
 const resultCanvas = document.getElementById("resultCanvas");
 const rctx = resultCanvas.getContext("2d");
