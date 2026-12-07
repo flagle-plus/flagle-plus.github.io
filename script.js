@@ -1,6 +1,5 @@
-let flags = require('./flags.json')
+const flags = await (await fetch("./flags.json")).json();
 console.log(flags);
-let flags = {}
 const resultCanvas = document.getElementById("resultCanvas");
 const rctx = resultCanvas.getContext("2d");
 const targetCanvas = document.getElementById("targetCanvas");
