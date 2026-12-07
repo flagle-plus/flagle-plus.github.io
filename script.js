@@ -1,4 +1,4 @@
-import flags from './flags.json' assert { type: 'json' };
+let flags = require('./flags.json')
 console.log(flags);
 let flags = {}
 const resultCanvas = document.getElementById("resultCanvas");
