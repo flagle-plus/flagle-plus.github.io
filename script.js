@@ -1,3 +1,5 @@
+import flags from './flags.json' assert { type: 'json' };
+console.log(flags);
 let flags = {}
 const resultCanvas = document.getElementById("resultCanvas");
 const rctx = resultCanvas.getContext("2d");
@@ -8,7 +10,7 @@ const ictx = inputCanvas.getContext("2d");
 const frameW = 3000;
 const frameH = 2000;
 
-fetch('https://github.com/flagle-plus/flagle-plus.github.io/flags.json')
+/*fetch('https://github.com/flagle-plus/flagle-plus.github.io/flags.json')
     .then(response => {
         if (!response.ok) {
            throw new Error("HTTP error " + response.status);
@@ -24,7 +26,7 @@ fetch('https://github.com/flagle-plus/flagle-plus.github.io/flags.json')
     .catch(error => {
         console.error('Error loading JSON:', error);
     });
-
+*/
 function start(){
   drawFlag(tctx,5);
   drawFlag(ictx,4);
