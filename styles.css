@@ -1,0 +1,13 @@
+#pageTitle{
+    text-align: center;
+    font-size: 50px;
+}
+#flagCanvasContainer{
+    text-align: center;
+}
+.flagCanvas{
+    margin: 5px;
+    border: 5px solid black;
+    width: 50%;
+    background-color: grey;
+}

@@ -1,0 +1,37 @@
+{
+    "packages": {
+        "un": [
+            {
+                "name" : "Afghanistan",
+                "imgpath": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Flag_of_Afghanistan_(2013%E2%80%932021).svg",
+                "dimensions": [3,2]
+            },
+            {
+                "name" : "Albania",
+                "imgpath" : "https://upload.wikimedia.org/wikipedia/commons/3/36/Flag_of_Albania.svg",
+                "dimensions" : [7,5]
+            },
+            {
+                "name" : "Algeria",
+                "imgpath" : "https://upload.wikimedia.org/wikipedia/commons/7/77/Flag_of_Algeria.svg",
+                "dimensions" : [3,2]
+            },
+            {
+                "name" : "Nepal",
+                "imgpath" : "https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg",
+                "dimensions" : [726,885]
+            },
+            {
+                "name" : "Sri Lanka",
+                "imgpath" : "https://upload.wikimedia.org/wikipedia/commons/1/11/Flag_of_Sri_Lanka.svg",
+                "dimensions" : [2,1]
+            },
+            {
+                "name" : "Switzerland",
+                "imgpath" : "https://upload.wikimedia.org/wikipedia/commons/f/f3/Flag_of_Switzerland.svg",
+                "dimensions" : [1,1]
+            }
+            
+        ]
+    }
+}
