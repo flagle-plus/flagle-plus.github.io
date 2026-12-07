@@ -9,23 +9,8 @@ const ictx = inputCanvas.getContext("2d");
 const frameW = 3000;
 const frameH = 2000;
 
-/*fetch('https://github.com/flagle-plus/flagle-plus.github.io/flags.json')
-    .then(response => {
-        if (!response.ok) {
-           throw new Error("HTTP error " + response.status);
-       }
-       return response.json();
-    })
-    .then(data => {
-        //flags = data;
-        //start();
-        console.log("read file successfully")
-        console.log(data)
-    })
-    .catch(error => {
-        console.error('Error loading JSON:', error);
-    });
-*/
+start();
+
 function start(){
   drawFlag(tctx,5);
   drawFlag(ictx,4);
