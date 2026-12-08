@@ -25,7 +25,7 @@ console.log("start")
   let overlap = calculateOverlap(inputImg,targetImg) //gets pixel data
   let resultImg = new ImageData(frameW,frameH) //creates image data object
   resultImg.data.set(overlap)
-  rctx.putImageData(resultImg,0,0)
+  //rctx.putImageData(resultImg,0,0)
   console.log(resultImg)
 
   
