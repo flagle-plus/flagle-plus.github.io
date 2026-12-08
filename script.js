@@ -21,6 +21,7 @@ console.log("start")
   let inputImg = ictx.getImageData(0,0,frameW,frameH)
   let targetImg = tctx.getImageData(0,0,frameW,frameH)
   
+  console.log("calculating overlap")
   let overlap = calculateOverlap(inputImg,targetImg) //gets pixel data
   let resultImg = new ImageData(frameW,frameH) //creates image data object
   resultImg.data.set(overlap)
@@ -56,8 +57,8 @@ function drawFlag(ctx,id){ //draws flag on canvas
 }
 
 function calculateOverlap(input, target){
-    console.log(input)
-    console.log(target)
+    console.log("input",input)
+    console.log("target",target)
     let overlap = []
     for(let i = 0; i<target.data.length-4; i+=4){
         if (colorDistance(input.data[i], input.data[i+1], input.data[i+2], target.data[i], target.data[i+1], target.data[i+2]) < Math.pow(colorSensitivity,2)){
