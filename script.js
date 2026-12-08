@@ -14,7 +14,7 @@ const colorSensitivity = 0.2
 document.getElementById("guessButton").onclick = start;
 
 function start(){
-console.log("start")
+console.log("hii <3")
   drawFlag(tctx,1);
   drawFlag(ictx,5);
   
@@ -25,9 +25,9 @@ console.log("start")
   let overlap = calculateOverlap(inputImg,targetImg) //gets pixel data
   let resultImg = new ImageData(frameW,frameH) //creates image data object
   resultImg.data.set(overlap)
-  //rctx.putImageData(resultImg,0,0)
   console.log(resultImg)
-
+  rctx.putImageData(resultImg,0,0)
+  
   
 
 }
