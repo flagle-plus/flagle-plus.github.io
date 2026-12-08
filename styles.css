@@ -1,6 +1,10 @@
+body{
+    background-color: #121212;
+}
 #pageTitle{
     text-align: center;
     font-size: 50px;
+    color: white;
 }
 #flagCanvasContainer{
     text-align: center;
