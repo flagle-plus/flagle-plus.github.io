@@ -9,6 +9,8 @@ const ictx = inputCanvas.getContext("2d");
 const frameW = 3000;
 const frameH = 2000;
 
+const colorSensitivity = 0.2
+
 document.getElementById("guessButton").onclick = start;
 
 function start(){
@@ -19,7 +21,12 @@ console.log("start")
   let inputImg = ictx.getImageData(0,0,frameW,frameH)
   let targetImg = tctx.getImageData(0,0,frameW,frameH)
   
-  let overlap = calculateOverlap(inputImg,targetImg) //gets overlap image
+  let overlap = calculateOverlap(inputImg,targetImg) //gets pixel data
+  let resultImg = new ImageData(frameW,frameH) //creates image data object
+  resultImg.data.set(overlap)
+  rctx.putImageData(resultImg,0,0)
+
+  
 
 }
 
@@ -52,6 +59,15 @@ function calculateOverlap(input, target){
     console.log(target)
     let overlap = []
     for(let i = 0; i<target.data.length-4; i+=4){
-
+        if (colorDistance(input.data[i], input.data[i+1], input.data[i+2], target.data[i], target.data[i+1], target.data[i+2]) < Math.pow(colorSensitivity,2)){
+            overlap.push(target.data[i], target.data[i+1], target.data[i+2], target.data[i+3])
+        }else{
+            overlap.push(0,0,0,0)
+        }
     }
+    return overlap;
+}
+
+function colorDistance(r1,g1,b1,r2,g2,b2){
+    return Math.pow((r1-r2)/255,2)+Math.pow((g1-g2)/255,2)+Math.pow((b1-b2)/255,2)
 }
