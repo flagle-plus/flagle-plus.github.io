@@ -25,6 +25,7 @@ console.log("start")
   let resultImg = new ImageData(frameW,frameH) //creates image data object
   resultImg.data.set(overlap)
   rctx.putImageData(resultImg,0,0)
+  console.log(resultImg)
 
   
 
