@@ -6,17 +6,28 @@ const targetCanvas = document.getElementById("targetCanvas");
 const tctx = targetCanvas.getContext("2d");
 const inputCanvas = document.getElementById("inputCanvas");
 const ictx = inputCanvas.getContext("2d");
-const frameW = 3000;
-const frameH = 2000;
+const frameW = 600;
+const frameH = 400;
 
-const colorSensitivity = 0.2
+document.getElementById("resultCanvas").width = frameW
+document.getElementById("resultCanvas").height = frameH
+document.getElementById("targetCanvas").width = frameW
+document.getElementById("targetCanvas").height = frameH
+document.getElementById("inputCanvas").width = frameW
+document.getElementById("inputCanvas").height = frameH
+
+const colorSensitivity = 0.35
 
 document.getElementById("guessButton").onclick = start;
 
+window.onload = function () {
+    ictx.fillRect(0,0,100,100);
+    console.log("onload")
+}
 function start(){
 console.log("hii <3")
-  drawFlag(tctx,1);
-  drawFlag(ictx,5);
+  drawFlag(tctx,3);
+  drawFlag(ictx,2);
   
   let inputImg = ictx.getImageData(0,0,frameW,frameH)
   let targetImg = tctx.getImageData(0,0,frameW,frameH)
@@ -28,8 +39,6 @@ console.log("hii <3")
   console.log(resultImg)
   rctx.putImageData(resultImg,0,0)
   
-  
-
 }
 
 function drawFlag(ctx,id){ //draws flag on canvas
@@ -61,7 +70,7 @@ function calculateOverlap(input, target){
     console.log("target",target)
     let overlap = []
     for(let i = 0; i<target.data.length-4; i+=4){
-        if (colorDistance(input.data[i], input.data[i+1], input.data[i+2], target.data[i], target.data[i+1], target.data[i+2]) < Math.pow(colorSensitivity,2)){
+        if (colorDistance(input.data[i], input.data[i+1], input.data[i+2], target.data[i], target.data[i+1], target.data[i+2]) < Math.pow(colorSensitivity,2) && target.data[i+3]>0 && input.data[i+3]>0){
             overlap.push(target.data[i], target.data[i+1], target.data[i+2], target.data[i+3])
         }else{
             overlap.push(0,0,0,0)
