@@ -3,6 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>Flagle+</title>
+        <script type="module" src="script.js"></script>
         <link rel="stylesheet" href="styles.css">
         <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
     </head>
@@ -11,12 +12,13 @@
         <div id="flagCanvasContainer">
             <canvas id="resultCanvas" class="flagCanvas" width="300" height="200">couldn't load canvas</canvas>
             <div class="centerDiv">
-                <button type="button" class="button-40" id="guessButton">Guess</button>
+                <button type="button" class="button-40" id="guessButton" disabled>Guess</button>
             </div>
             <canvas id="targetCanvas" class="flagCanvas" width="3000" height="2000">couldn't load canvas</canvas>
             <canvas id="inputCanvas" class="flagCanvas" width="3000" height="2000">couldn't load canvas</canvas>
         </div>
     </body>
-    <script type="module" src="script.js"></script>
+   
+    
 
 </html>
